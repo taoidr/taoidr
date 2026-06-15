@@ -130,7 +130,7 @@ Core_Focus:
 # 📡 Connect With Me
 
 ```bash
-Email      : leim4u17@gmail.com
+Email      : taoidr@hotmail.com
 ```
 
 ### 🔗 Socials
