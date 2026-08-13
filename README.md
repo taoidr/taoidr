@@ -135,7 +135,7 @@ Email      : taoidr@hotmail.com
 
 ### 🔗 Socials
 
-- X/Twitter → https://x.com/tao_officiel
+- X/Twitter → https://x.com/tao_idr
 - LinkedIn → https://linkedin.com/in/taofic-security
 - Website → https://taoidr.me
 
