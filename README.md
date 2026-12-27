@@ -1,140 +1,64 @@
-# 👨‍💻 Hello World, I'm Taofic Idrissou aka Tao IDR
+# Taofic Idrissou · Tao IDR
 
-```json
-{
-  "role": "Security-Driven IT Specialist",
-  "philosophy": "Privacy-first. Defense-oriented. Always learning."
-}
-```
+**Cybersecurity Consultant & DevSecOps Engineer**
 
-A security-minded IT professional with 5+ years of freelance experience designing, maintaining, and hardening resilient IT infrastructures for small businesses and independent clients.
+> Privacy-first. Defense by design. Build systems that are hard to break—and resilient when tested.
 
-My background blends **systems administration, defensive cybersecurity, and offensive security research**, with a strong focus on proactive threat mitigation, endpoint security, and infrastructure stability. I am currently exploring deeper into **Security Operations Center (SOC)** and **Blue Team** environments through intensive hands-on labs, attack simulations, and defensive analysis training.
+I design, harden, and assess IT and application infrastructure with a consultant's view of risk and an engineer's bias toward automation. Over 5+ years of freelance engagements with small businesses and independent clients, I have paired hands-on systems engineering with adversarial security validation to replace reactive firefighting with durable baselines.
 
-I believe cybersecurity is not just about reacting to incidents — it's about building systems that are difficult to break in the first place.
-
----
-
-# 🖥️ `sudo systemctl status taofic`
-
-```yaml
-Status:
-- Pursuing B.S. in Computer Science
-- University of the People
-- Dean's List Honoree
-
-Experience:
-- 5+ years freelance IT & infrastructure support
-- 99%+ uptime maintenance across client systems
-- 10+ incidents resolved monthly
-
-Languages:
-- French
-- English
-- Spanish
+```text
+● taofic.service — Cybersecurity Consultant & DevSecOps Engineer
+   Focus   : Security Advisory · Hardening · AppSec · Automation
+   Clients : 5+ years freelance infrastructure & security engagements
+   Degree  : B.S. in Computer Science — University of the People (Dean's List)
+   Langs   : French · English · Spanish
+   Web     : [https://taoidr.me](https://taoidr.me)
 ```
 
 ---
 
-# 🧰 Technical Arsenal
+## Core Capabilities
 
-```yaml
-Defensive_Security:
-- SIEM Fundamentals & Log Analysis
-- Incident Response & Threat Detection
-- Windows Server & Active Directory Hardening
-- Endpoint Protection & Network Security
-- Security Monitoring & Vulnerability Mitigation
-
-Offensive_Security:
-- Penetration Testing Fundamentals
-- Network Reconnaissance (Nmap)
-- Exploitation Frameworks (Metasploit)
-- Web Application Testing
-- OWASP Top 10 Analysis
-
-Programming_&_Automation:
-- Python (Automation & Security Scripting)
-- SQL (Querying & Data Analysis)
-- Bash Scripting
-
-Systems_&_Platforms:
-- Linux (Kali, Ubuntu)
-- Windows Server Ecosystem
-- Virtualized Lab Environments
-```
+| Domain | Capabilities & Tooling |
+| :--- | :--- |
+| **Advisory & GRC Readiness** | Risk-driven architecture reviews · Configuration drift baselines (NIST SP 800-128, CIS Controls v8.1) · Incident & breach-reporting alignment (GDPR Art. 33, NIS2) · Vulnerability disclosure (`security.txt` / RFC 9116) |
+| **DevSecOps & Hardening** | Secure SDLC practices · Linux (Ubuntu, Kali) & Windows Server / Active Directory hardening · Secrets & encryption hygiene (Kubernetes Secrets, `etcd` encryption with KMS v2) · Virtualized lab environments |
+| **Application & API Security** | OWASP Top 10 remediation · Manual assessment (Burp Suite) · Parameterized queries & input validation · Safe XML parsing · JWT/session lifecycle design · TLS 1.3 & HTTP security headers |
+| **Adversarial Validation** | Attack surface enumeration (Nmap) · Active Directory & Kerberos auditing (PowerView) · Controlled exploit validation (Metasploit) to verify real-world defensive posture |
+| **Automation & Investigation** | Python (security scripting & automation) · Bash scripting · SQL (querying & log analysis) · SIEM & structured log review |
 
 ---
 
-# 🧪 Cybersecurity Projects & Labs
+## Selected Focus & Engineering Work
 
-## 🔍 Network Reconnaissance & Exploitation
+### Application & API Security Architecture
+Translate manual findings from **Burp Suite** and OWASP Top 10 threat classes into durable engineering controls—covering injection prevention (parameterized queries), safe XML parser configuration, XSS mitigation, hardened HTTP security headers, TLS 1.3 enforcement, and resilient authentication/JWT session lifecycles.
 
-Conducted simulated enterprise reconnaissance operations using **Nmap** and **Metasploit** to identify exposed services, enumerate attack surfaces, and validate exploitation paths inside controlled lab environments.
+### Infrastructure, Baseline & Domain Hardening
+Design repeatable hardening baselines aligned with **CIS Controls v8.1** and **NIST SP 800-128** across Linux and Windows Server ecosystems. Pair defensive baseline checks with **Active Directory** attack-path auditing (Kerberos enumeration, privilege escalation, network pivoting) and secrets/encryption-at-rest hygiene including **Kubernetes `etcd` encryption with KMS v2**.
 
-### Focus Areas
-- Service Enumeration
-- Vulnerability Discovery
-- Exploit Validation
-- Post-Exploitation Basics
-
----
-
-## 🛡️ Active Directory & Privilege Escalation
-
-Built and analyzed Windows domain lab environments to practice authentication attacks, privilege escalation techniques, and Active Directory enumeration using tools like **PowerView**.
-
-### Focus Areas
-- Kerberos Enumeration
-- Domain Reconnaissance
-- Privilege Escalation
-- Network Pivoting
+### Security Readiness & Technical Communication
+Support lean teams and independent clients on practical readiness—breach-reporting workflows (**GDPR Art. 33**, **NIS2**), standardized vulnerability reporting (**RFC 9116 `security.txt`**), and clear defensive takeaways published under **Tao • IDR** (`#TaoIDR`).
 
 ---
 
-## 🌐 Web Application Security Research
+## Education & Credentials
 
-Performed manual web application testing using **Burp Suite**, identifying and documenting vulnerabilities aligned with the **OWASP Top 10**, including:
+**Education & Certifications**
+- **B.S. in Computer Science** — University of the People *(Dean's List Honoree)*
+- **Google Cybersecurity Professional Certificate**
 
-- Cross-Site Scripting (XSS)
-- SQL Injection (SQLi)
-- Authentication Weaknesses
-- Session Misconfigurations
-
----
-
-# 🏅 Certifications & Learning Paths
-
-```yaml
-Completed:
-- Google Cybersecurity Professional Certificate
-- TryHackMe: Jr Penetration Tester Path
-- TryHackMe: Cyber Defense Path
-- TryHackMe: CompTIA PenTest+ Pathway
-
-Core_Focus:
-- SIEM & Log Analysis
-- Python for Security
-- SQL for Investigation
-- Incident Response
-- Threat Detection
-```
+**Specialized Training Tracks**
+- TryHackMe: *Jr Penetration Tester*, *Cyber Defense*, and *CompTIA PenTest+* pathways
 
 ---
 
-# 📡 Connect With Me
+## Connect
 
-```bash
-Email      : taoidr@hotmail.com
-```
-
-### 🔗 Socials
-
-- X/Twitter → https://x.com/tao_idr
-- LinkedIn → https://linkedin.com/in/taofic-security
-- Website → https://taoidr.me
-
----
+- **Email:** [taoidr@hotmail.com](mailto:taoidr@hotmail.com)
+- **Website:** [taoidr.me](https://taoidr.me)
+- **LinkedIn:** [linkedin.com/in/taofic-security](https://linkedin.com/in/taofic-security)
+- **X / Twitter:** [@tao_idr](https://x.com/tao_idr)
 
 ```bash
 echo "Let's build something secure."
