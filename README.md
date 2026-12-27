@@ -2,15 +2,15 @@
 
 **Cybersecurity Consultant & DevSecOps Engineer**
 
-> Privacy-first. Defense by design. Build systems that are hard to break—and resilient when tested.
+> Privacy-first. Defense by design. Build systems that are hard to break and resilient when tested.
 
 I design, harden, and assess IT and application infrastructure with a consultant's view of risk and an engineer's bias toward automation. Over 5+ years of freelance engagements with small businesses and independent clients, I have paired hands-on systems engineering with adversarial security validation to replace reactive firefighting with durable baselines.
 
 ```text
-● taofic.service — Cybersecurity Consultant & DevSecOps Engineer
+● taofic.service - Cybersecurity Consultant & DevSecOps Engineer
    Focus   : Security Advisory · Hardening · AppSec · Automation
    Clients : 5+ years freelance infrastructure & security engagements
-   Degree  : B.S. in Computer Science — University of the People (Dean's List)
+   Degree  : B.S. in Computer Science, University of the People (Dean's List)
    Langs   : French · English · Spanish
    Web     : [https://taoidr.me](https://taoidr.me)
 ```
@@ -32,20 +32,20 @@ I design, harden, and assess IT and application infrastructure with a consultant
 ## Selected Focus & Engineering Work
 
 ### Application & API Security Architecture
-Translate manual findings from **Burp Suite** and OWASP Top 10 threat classes into durable engineering controls—covering injection prevention (parameterized queries), safe XML parser configuration, XSS mitigation, hardened HTTP security headers, TLS 1.3 enforcement, and resilient authentication/JWT session lifecycles.
+Translate manual findings from **Burp Suite** and OWASP Top 10 threat classes into durable engineering controls, covering injection prevention (parameterized queries), safe XML parser configuration, XSS mitigation, hardened HTTP security headers, TLS 1.3 enforcement, and resilient authentication/JWT session lifecycles.
 
 ### Infrastructure, Baseline & Domain Hardening
 Design repeatable hardening baselines aligned with **CIS Controls v8.1** and **NIST SP 800-128** across Linux and Windows Server ecosystems. Pair defensive baseline checks with **Active Directory** attack-path auditing (Kerberos enumeration, privilege escalation, network pivoting) and secrets/encryption-at-rest hygiene including **Kubernetes `etcd` encryption with KMS v2**.
 
 ### Security Readiness & Technical Communication
-Support lean teams and independent clients on practical readiness—breach-reporting workflows (**GDPR Art. 33**, **NIS2**), standardized vulnerability reporting (**RFC 9116 `security.txt`**), and clear defensive takeaways published under **Tao • IDR** (`#TaoIDR`).
+Support lean teams and independent clients on practical readiness: breach-reporting workflows (**GDPR Art. 33**, **NIS2**), standardized vulnerability reporting (**RFC 9116 `security.txt`**), and clear defensive takeaways published under **Tao • IDR** (`#TaoIDR`).
 
 ---
 
 ## Education & Credentials
 
 **Education & Certifications**
-- **B.S. in Computer Science** — University of the People *(Dean's List Honoree)*
+- **B.S. in Computer Science**, University of the People *(Dean's List Honoree)*
 - **Google Cybersecurity Professional Certificate**
 
 **Specialized Training Tracks**
