@@ -19,24 +19,19 @@ I believe cybersecurity is not just about reacting to incidents — it's about b
 
 ```yaml
 Status:
-  - Pursuing B.S. in Computer Science
-  - University of the People (Expected 2027)
-  - Dean's List Honoree
+- Pursuing B.S. in Computer Science
+- University of the People
+- Dean's List Honoree
 
 Experience:
-  - 5+ years freelance IT & infrastructure support
-  - 99%+ uptime maintenance across client systems
-  - 10+ incidents resolved monthly
-
-Current_Mission:
-  - Transition into SOC & Defensive Security Operations
-  - Expand expertise in SIEM, threat detection, and incident response
-  - Build advanced offensive/defensive lab environments
+- 5+ years freelance IT & infrastructure support
+- 99%+ uptime maintenance across client systems
+- 10+ incidents resolved monthly
 
 Languages:
-  - French
-  - English
-  - Spanish
+- French
+- English
+- Spanish
 ```
 
 ---
@@ -45,28 +40,28 @@ Languages:
 
 ```yaml
 Defensive_Security:
-  - SIEM Fundamentals & Log Analysis
-  - Incident Response & Threat Detection
-  - Windows Server & Active Directory Hardening
-  - Endpoint Protection & Network Security
-  - Security Monitoring & Vulnerability Mitigation
+- SIEM Fundamentals & Log Analysis
+- Incident Response & Threat Detection
+- Windows Server & Active Directory Hardening
+- Endpoint Protection & Network Security
+- Security Monitoring & Vulnerability Mitigation
 
 Offensive_Security:
-  - Penetration Testing Fundamentals
-  - Network Reconnaissance (Nmap)
-  - Exploitation Frameworks (Metasploit)
-  - Web Application Testing
-  - OWASP Top 10 Analysis
+- Penetration Testing Fundamentals
+- Network Reconnaissance (Nmap)
+- Exploitation Frameworks (Metasploit)
+- Web Application Testing
+- OWASP Top 10 Analysis
 
 Programming_&_Automation:
-  - Python (Automation & Security Scripting)
-  - SQL (Querying & Data Analysis)
-  - Bash Scripting
+- Python (Automation & Security Scripting)
+- SQL (Querying & Data Analysis)
+- Bash Scripting
 
 Systems_&_Platforms:
-  - Linux (Kali, Ubuntu)
-  - Windows Server Ecosystem
-  - Virtualized Lab Environments
+- Linux (Kali, Ubuntu)
+- Windows Server Ecosystem
+- Virtualized Lab Environments
 ```
 
 ---
@@ -112,17 +107,17 @@ Performed manual web application testing using **Burp Suite**, identifying and d
 
 ```yaml
 Completed:
-  - Google Cybersecurity Professional Certificate
-  - TryHackMe: Jr Penetration Tester Path
-  - TryHackMe: Cyber Defense Path
-  - TryHackMe: CompTIA PenTest+ Pathway
+- Google Cybersecurity Professional Certificate
+- TryHackMe: Jr Penetration Tester Path
+- TryHackMe: Cyber Defense Path
+- TryHackMe: CompTIA PenTest+ Pathway
 
 Core_Focus:
-  - SIEM & Log Analysis
-  - Python for Security
-  - SQL for Investigation
-  - Incident Response
-  - Threat Detection
+- SIEM & Log Analysis
+- Python for Security
+- SQL for Investigation
+- Incident Response
+- Threat Detection
 ```
 
 ---
